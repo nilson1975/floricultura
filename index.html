@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floricultura Jardim Encantado</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            left: 0;
+            background-color: #198754;
+            z-index: 1000;
+        }
+
+        .navbar-nav .nav-link.active {
+            color: #fff;
+            background-color: #145c32;
+            border-radius: 5px;
+        }
+
+        .nav-link {
+            text-align: center;
+            color: #fff;
+        }
+
+        .nav-link:hover {
+            color: #d4edda;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .titulo-secao {
+            color: #198754;
+        }
+
+        .card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: #198754;
+            color: #fff;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#menu-navegacao" data-bs-smooth-scroll="true" tabindex="0">
+
+    <header class="p-3">
+        <div class="container">
+            <div class="navbar navbar-expand-lg">
+                <h1 class="text-white">Jardim Encantado</h1>
+
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse"
+                    data-bs-target="#menu-navegacao">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <nav class="collapse navbar-collapse justify-content-end" id="menu-navegacao">
+                    <ul class="nav nav-pills d-block d-md-flex">
+                        <li class="nav-item fw-bold">
+                            <a href="#sobre" class="nav-link active">
+                                Sobre
+                            </a>
+                        </li>
+
+                        <li class="nav-item fw-bold">
+                            <a href="#flores" class="nav-link">
+                                Flores
+                            </a>
+                        </li>
+
+                        <li class="nav-item fw-bold">
+                            <a href="#buques" class="nav-link">
+                                Buquês
+                            </a>
+                        </li>
+
+                        <li class="nav-item fw-bold">
+                            <a href="#contato" class="nav-link">
+                                Contato
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div id="carousel-flores" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active" data-bs-interval="3000">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1200"
+                    class="d-block w-100" alt="Flores coloridas">
+            </div>
+
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?q=80&w=1200"
+                    class="d-block w-100" alt="Buquê de rosas">
+            </div>
+
+            <div class="carousel-item" data-bs-interval="3000">
+                <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?q=80&w=1200"
+                    class="d-block w-100" alt="Arranjo floral">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-flores"
+            data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-flores"
+            data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel-flores" class="active"
+                data-bs-slide-to="0"></button>
+
+            <button type="button" data-bs-target="#carousel-flores"
+                data-bs-slide-to="1"></button>
+
+            <button type="button" data-bs-target="#carousel-flores"
+                data-bs-slide-to="2"></button>
+        </div>
+    </div>
+
+    <section id="sobre">
+        <div class="container">
+
+            <div class="row">
+                <div class="col-md-5">
+                    <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1000"
+                        class="d-block w-100 rounded" alt="Floricultura">
+                </div>
+
+                <div class="col-md-7">
+                    <h2 class="titulo-secao">Sobre a Floricultura</h2>
+
+                    <p>
+                        A Jardim Encantado oferece flores naturais, buquês personalizados e arranjos especiais
+                        para todas as ocasiões.
+                    </p>
+
+                    <p>
+                        Trabalhamos com flores frescas e entregas rápidas para tornar momentos ainda mais especiais.
+                    </p>
+
+                    <h3 class="titulo-secao">Nossos diferenciais</h3>
+
+                    <ul>
+                        <li>Flores frescas diariamente</li>
+                        <li>Buquês personalizados</li>
+                        <li>Entrega rápida</li>
+                        <li>Atendimento especializado</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="flores" class="bg-light">
+        <div class="container">
+
+            <div class="row">
+                <h2 class="text-center titulo-secao mb-5">
+                    Nossas Flores
+                </h2>
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?q=80&w=1000"
+                            alt="Rosas">
+
+                        <div class="card-body">
+                            <h4 class="card-title">Rosas</h4>
+
+                            <p class="card-text">
+                                Rosas vermelhas, brancas e rosas para presentes especiais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1000"
+                            alt="Girassóis">
+
+                        <div class="card-body">
+                            <h4 class="card-title">Girassóis</h4>
+
+                            <p class="card-text">
+                                Flores vibrantes e alegres para decorar qualquer ambiente.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1455656678494-4d1b5f3e7ad1?q=80&w=1000"
+                            alt="Orquídeas">
+
+                        <div class="card-body">
+                            <h4 class="card-title">Orquídeas</h4>
+
+                            <p class="card-text">
+                                Elegância e sofisticação em lindas orquídeas decorativas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="buques">
+        <div class="container">
+
+            <div class="row">
+                <h2 class="text-center titulo-secao mb-5">
+                    Buquês Especiais
+                </h2>
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-6">
+                    <div class="card mb-4">
+                        <img src="https://images.unsplash.com/photo-1526397751294-331021109fbd?q=80&w=1000"
+                            alt="Buquê romântico">
+
+                        <div class="card-body">
+                            <h4 class="card-title">Buquê Romântico</h4>
+
+                            <p class="card-text">
+                                Ideal para aniversários, datas especiais e pedidos românticos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card mb-4">
+                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=1000"
+                            alt="Buquê delicado">
+
+                        <div class="card-body">
+                            <h4 class="card-title">Buquê Delicado</h4>
+
+                            <p class="card-text">
+                                Arranjos delicados e sofisticados para presentear com carinho.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="bg-light">
+        <div class="container">
+
+            <div class="row">
+                <h2 class="text-center titulo-secao mb-5">
+                    Entre em Contato
+                </h2>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+
+                    <form>
+
+                        <div class="mb-3">
+                            <label for="nome" class="form-label fw-bold">
+                                Seu nome
+                            </label>
+
+                            <input type="text" id="nome" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">
+                                Seu e-mail
+                            </label>
+
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="telefone" class="form-label fw-bold">
+                                Seu telefone
+                            </label>
+
+                            <input type="tel" id="telefone" class="form-control">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label fw-bold">
+                                Sua mensagem
+                            </label>
+
+                            <textarea id="mensagem" class="form-control"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-success fw-bold">
+                            Enviar
+                        </button>
+
+                    </form>
+                </div>
+
+                <div class="col-md-6">
+                    <h4 class="titulo-secao">Endereço</h4>
+
+                    <p>
+                        Rua das Flores, 150 - Centro
+                    </p>
+
+                    <h4 class="titulo-secao">Horário de funcionamento</h4>
+
+                    <p>
+                        Segunda a sábado - 08h às 19h
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p class="m-0">
+                &copy; 2026 Jardim Encantado - Todos os direitos reservados
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
